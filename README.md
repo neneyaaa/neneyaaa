@@ -1,16 +1,15 @@
-## Hi there 👋
+# 陈旭彤
 
-<!--
-**neneyaaa/neneyaaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🏫 学术背景
+- **机构**：北京师范大学，人工智能学院
+- **身份**：本科生
 
-Here are some ideas to get you started:
+## 🔬 研究方向
+- 人工智能
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📧 联系方式
+- **邮箱**： 202311081019@mail.bnu.edu.cn
+- **GitHub**： [neneyaaa](https://github.com/neneyaaa)
+
+## 📚 教育经历
+- **2023-至今** 北京师范大学，人工智能学院，本科生
